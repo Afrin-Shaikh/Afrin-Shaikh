@@ -1,57 +1,87 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+# 👋 Hi there, I'm Afrin Shaikh
 
-###
+🎯 Data Science & Biological Sciences Undergraduate | Aspiring Data Analyst  
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/afrin-shaikh-110905213" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-</div>
+Welcome to my GitHub! I’m passionate about using **data to understand real-world problems**, especially at the intersection of **technology, health, and social impact**. I enjoy transforming raw datasets into **clear insights, meaningful patterns, and actionable decisions**.
 
-###
+---
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Afrin-Shaikh.Afrin-Shaikh&"  />
-</div>
+## 🔭 What I'm Currently Working On
+- Building **data analysis pipelines** for real-world datasets  
+- Creating **interactive dashboards & reports**  
+- Strengthening my **SQL + analytics skills**  
+- Developing portfolio-ready **data projects for industry roles**  
 
-###
+---
 
-<h1 align="center">hey there 👋</h1>
+## 🌱 What I'm Learning
+- Advanced **SQL for data analysis**  
+- Data storytelling & **business-focused insights**  
+- Machine Learning for **real-world applications**  
+- End-to-end **data analytics workflows**  
 
-###
+---
 
-<h3 align="left">👩‍💻  About Me</h3>
+## 👨‍💻 Projects
 
-###
+### 📊 Student Academic Performance Clustering
+- Applied **K-Means clustering** on student data (1,195 records, 31 features)  
+- Identified behavioral groups based on study habits & performance  
+- Engineered features like *Study Efficiency Index*  
 
-<p align="left">I'm Afrin Shaikh, a B.Sc. student at Krea University majoring in Data Science and Biological Sciences.<br><br>- 🔭 I’m currently studying data science and biological sciences.<br>- 📚 I'm exploring various platforms through courses and projects to expand my knowledge.<br> </p>
+👉 Focus: Data segmentation & pattern recognition  
 
-###
+---
 
-<h3 align="left">🛠 Languages and Tools</h3>
+### 📈 Data Tracking & Reporting Dashboard
+- Built dashboards using **Python, Excel & Google Sheets**  
+- Automated reporting workflows and improved data accuracy  
+- Identified key trends for faster decision-making  
 
-###
+👉 Focus: Reporting & visualization  
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" height="40" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="r logo"  />
-  <img width="12" />
-  <img src="https://logowik.com/content/uploads/images/tableau2666.logowik.com.webp" height="40" alt="tableau logo"  />
-</div>
+---
 
-###
+### 🧹 Data Cleaning & Analysis Pipeline *(In Progress)*
+- Designing a pipeline for handling missing values, duplicates & inconsistencies  
+- Documenting every step for reproducibility  
 
-<h3 align="left">🔥   My Stats :</h3>
+👉 Focus: Real-world data preprocessing  
 
-###
+---
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Afrin-Shaikh&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+## 🌟 Highlights
+- Analyzed and structured **academic & outreach datasets** across internships  
+- Built data tracking systems handling **100+ records efficiently**  
+- Used data insights to improve **student performance & outreach outcomes**  
+- Strong focus on **clear communication of insights**  
 
+---
 
+## 🧑‍💻 Skills
+
+**Languages:**  
+Python, SQL, R  
+
+**Libraries & Tools:**  
+Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn  
+
+**Data Skills:**  
+Data Cleaning • EDA • Visualization • Feature Engineering • Clustering  
+
+**Tools:**  
+Excel • Google Sheets • Jupyter Notebook • Google Colab  
+
+**Other:**  
+Problem Solving • Structured Thinking • Reporting • Communication  
+
+---
+
+## 📫 How to Reach Me
+- 📧 Email: afrin_shaikh.sias23@krea.ac.in  
+- 💼 LinkedIn: [Add your link here]  
+
+---
+
+## 🚀 Let's Connect
+I’m always open to collaborating on **data-driven projects, internships, and research opportunities**. Feel free to explore my repositories and connect—let’s build something impactful together!
