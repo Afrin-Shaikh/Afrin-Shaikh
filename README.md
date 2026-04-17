@@ -1,12 +1,12 @@
 # 👋 Hi there, I'm Afrin Shaikh
 
-🎯 Data Science & Biological Sciences Undergraduate | Aspiring Data Analyst  
+Data Science & Biological Sciences Undergraduate | Aspiring Data Analyst  
 
 Welcome to my GitHub! I’m passionate about using **data to understand real-world problems**, especially at the intersection of **technology, health, and social impact**. I enjoy transforming raw datasets into **clear insights, meaningful patterns, and actionable decisions**.
 
 ---
 
-## 🔭 What I'm Currently Working On
+## What I'm Currently Working On
 - Building **data analysis pipelines** for real-world datasets  
 - Creating **interactive dashboards & reports**  
 - Strengthening my **SQL + analytics skills**  
@@ -14,7 +14,7 @@ Welcome to my GitHub! I’m passionate about using **data to understand real-wor
 
 ---
 
-## 🌱 What I'm Learning
+## What I'm Learning
 - Advanced **SQL for data analysis**  
 - Data storytelling & **business-focused insights**  
 - Machine Learning for **real-world applications**  
@@ -22,9 +22,9 @@ Welcome to my GitHub! I’m passionate about using **data to understand real-wor
 
 ---
 
-## 👨‍💻 Projects
+## Projects
 
-### 📊 Student Academic Performance Clustering
+### Student Academic Performance Clustering
 - Applied **K-Means clustering** on student data (1,195 records, 31 features)  
 - Identified behavioral groups based on study habits & performance  
 - Engineered features like *Study Efficiency Index*  
@@ -38,15 +38,15 @@ Welcome to my GitHub! I’m passionate about using **data to understand real-wor
 - Automated reporting workflows and improved data accuracy  
 - Identified key trends for faster decision-making  
 
-👉 Focus: Reporting & visualization  
+ Focus: Reporting & visualization  
 
 ---
 
-### 🧹 Data Cleaning & Analysis Pipeline *(In Progress)*
+### Data Cleaning & Analysis Pipeline *(In Progress)*
 - Designing a pipeline for handling missing values, duplicates & inconsistencies  
 - Documenting every step for reproducibility  
 
-👉 Focus: Real-world data preprocessing  
+ Focus: Real-world data preprocessing  
 
 ---
 
@@ -58,7 +58,7 @@ Welcome to my GitHub! I’m passionate about using **data to understand real-wor
 
 ---
 
-## 🧑‍💻 Skills
+##  Skills
 
 **Languages:**  
 Python, SQL, R  
@@ -79,7 +79,7 @@ Problem Solving • Structured Thinking • Reporting • Communication
 
 ## 📫 How to Reach Me
 - 📧 Email: afrin_shaikh.sias23@krea.ac.in  
-- 💼 LinkedIn: [Add your link here]  
+- 💼 LinkedIn: www.linkedin.com/in/afrin-shaikh-110905213   
 
 ---
 
