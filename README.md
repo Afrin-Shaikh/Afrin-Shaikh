@@ -27,7 +27,8 @@ Welcome to my GitHub! I’m passionate about using **data to understand real-wor
 ### Student Academic Performance Clustering
 - Applied **K-Means clustering** on student data (1,195 records, 31 features)  
 - Identified behavioral groups based on study habits & performance  
-- Engineered features like *Study Efficiency Index*  
+- Engineered features like *Study Efficiency Index*
+- 📄 Detailed Report: [View Report:https://docs.google.com/document/d/1o7ieWfgUlSvbwTAGrLxOC02iHj_W4q75ejbcbJ4eRi4/edit?usp=sharing]
 
 👉 Focus: Data segmentation & pattern recognition  
 
